@@ -48,6 +48,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/anujku-09/LeetCode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/anujku-09/LeetCode/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1552-magnetic-force-between-two-balls](https://github.com/anujku-09/competitive_programming/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
+| [1642-furthest-building-you-can-reach](https://github.com/anujku-09/competitive_programming/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anujku-09/LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/anujku-09/competitive_programming/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anujku-09/competitive_programming/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -65,6 +66,7 @@
 | [0678-valid-parenthesis-string](https://github.com/anujku-09/competitive_programming/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anujku-09/competitive_programming/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/anujku-09/competitive_programming/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [1642-furthest-building-you-can-reach](https://github.com/anujku-09/competitive_programming/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anujku-09/LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/anujku-09/competitive_programming/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/anujku-09/competitive_programming/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -294,6 +296,7 @@
 | [0239-sliding-window-maximum](https://github.com/anujku-09/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0703-kth-largest-element-in-a-stream](https://github.com/anujku-09/LeetCode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [1046-last-stone-weight](https://github.com/anujku-09/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
+| [1642-furthest-building-you-can-reach](https://github.com/anujku-09/competitive_programming/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
