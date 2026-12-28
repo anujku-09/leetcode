@@ -43,6 +43,7 @@
 | [0503-next-greater-element-ii](https://github.com/anujku-09/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0630-course-schedule-iii](https://github.com/anujku-09/competitive_programming/tree/main/0630-course-schedule-iii/) | Hard |
 | [0739-daily-temperatures](https://github.com/anujku-09/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
+| [0871-minimum-number-of-refueling-stops](https://github.com/anujku-09/competitive_programming/tree/main/0871-minimum-number-of-refueling-stops/) | Hard |
 | [0907-sum-of-subarray-minimums](https://github.com/anujku-09/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/anujku-09/LeetCode/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1046-last-stone-weight](https://github.com/anujku-09/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
@@ -66,6 +67,7 @@
 | [0435-non-overlapping-intervals](https://github.com/anujku-09/LeetCode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0630-course-schedule-iii](https://github.com/anujku-09/competitive_programming/tree/main/0630-course-schedule-iii/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/anujku-09/competitive_programming/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0871-minimum-number-of-refueling-stops](https://github.com/anujku-09/competitive_programming/tree/main/0871-minimum-number-of-refueling-stops/) | Hard |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anujku-09/competitive_programming/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/anujku-09/competitive_programming/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1642-furthest-building-you-can-reach](https://github.com/anujku-09/competitive_programming/tree/main/1642-furthest-building-you-can-reach/) | Medium |
@@ -200,6 +202,7 @@
 | [0435-non-overlapping-intervals](https://github.com/anujku-09/LeetCode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/anujku-09/competitive_programming/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0834-sum-of-distances-in-tree](https://github.com/anujku-09/competitive_programming/tree/main/0834-sum-of-distances-in-tree/) | Hard |
+| [0871-minimum-number-of-refueling-stops](https://github.com/anujku-09/competitive_programming/tree/main/0871-minimum-number-of-refueling-stops/) | Hard |
 | [0907-sum-of-subarray-minimums](https://github.com/anujku-09/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -298,6 +301,7 @@
 | [0239-sliding-window-maximum](https://github.com/anujku-09/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0630-course-schedule-iii](https://github.com/anujku-09/competitive_programming/tree/main/0630-course-schedule-iii/) | Hard |
 | [0703-kth-largest-element-in-a-stream](https://github.com/anujku-09/LeetCode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0871-minimum-number-of-refueling-stops](https://github.com/anujku-09/competitive_programming/tree/main/0871-minimum-number-of-refueling-stops/) | Hard |
 | [1046-last-stone-weight](https://github.com/anujku-09/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
 | [1642-furthest-building-you-can-reach](https://github.com/anujku-09/competitive_programming/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 ## Merge Sort
