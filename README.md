@@ -10,6 +10,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anujku-09/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/anujku-09/LeetCode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0278-first-bad-version](https://github.com/anujku-09/LeetCode/tree/main/0278-first-bad-version/) | Easy |
+| [0410-split-array-largest-sum](https://github.com/anujku-09/competitive_programming/tree/main/0410-split-array-largest-sum/) | Hard |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/anujku-09/LeetCode/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/anujku-09/LeetCode/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 ## Interactive
@@ -35,6 +36,7 @@
 | [0239-sliding-window-maximum](https://github.com/anujku-09/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0260-single-number-iii](https://github.com/anujku-09/competitive_programming/tree/main/0260-single-number-iii/) | Medium |
 | [0321-create-maximum-number](https://github.com/anujku-09/LeetCode/tree/main/0321-create-maximum-number/) | Hard |
+| [0410-split-array-largest-sum](https://github.com/anujku-09/competitive_programming/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/anujku-09/LeetCode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0496-next-greater-element-i](https://github.com/anujku-09/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/anujku-09/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -56,6 +58,7 @@
 | ------- | ------- |
 | [0321-create-maximum-number](https://github.com/anujku-09/LeetCode/tree/main/0321-create-maximum-number/) | Hard |
 | [0402-remove-k-digits](https://github.com/anujku-09/LeetCode/tree/main/0402-remove-k-digits/) | Medium |
+| [0410-split-array-largest-sum](https://github.com/anujku-09/competitive_programming/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/anujku-09/LeetCode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/anujku-09/competitive_programming/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anujku-09/competitive_programming/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -187,6 +190,7 @@
 | [0085-maximal-rectangle](https://github.com/anujku-09/LeetCode/tree/main/0085-maximal-rectangle/) | Hard |
 | [0119-pascals-triangle-ii](https://github.com/anujku-09/LeetCode/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0279-perfect-squares](https://github.com/anujku-09/competitive_programming/tree/main/0279-perfect-squares/) | Medium |
+| [0410-split-array-largest-sum](https://github.com/anujku-09/competitive_programming/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/anujku-09/LeetCode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/anujku-09/competitive_programming/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0834-sum-of-distances-in-tree](https://github.com/anujku-09/competitive_programming/tree/main/0834-sum-of-distances-in-tree/) | Hard |
@@ -398,4 +402,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/anujku-09/competitive_programming/tree/main/0279-perfect-squares/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0410-split-array-largest-sum](https://github.com/anujku-09/competitive_programming/tree/main/0410-split-array-largest-sum/) | Hard |
 <!---LeetCode Topics End-->
