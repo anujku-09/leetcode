@@ -1,33 +1,38 @@
 class Solution {
 public:
-int solve(int i, int c, const vector<int>& nums, vector<vector<int>>& dp) {
-    int n = nums.size();
-    if (c == 1) {
-        int sum = 0;
-        for (int idx = i; idx < n; idx++) sum += nums[idx];
-        return sum;
+    int splitArray(vector<int>& nums, int k) {
+        long long low = 0, high = 0;
+        for(int x : nums) {
+            low = max(low, (long long)x);
+            high += x;
+        }
+
+        long long ans = high;
+        while(low <= high) {
+            long long mid = low + (high - low) / 2;
+            if(canSplit(nums, k, mid)) {
+                ans = mid;
+                high = mid - 1;
+            } else {
+                low  = mid + 1;
+            }
+        } 
+        return ans;
     }
 
-    if (dp[i][c] != -1) {
-        return dp[i][c];
+    bool canSplit(const vector<int>& nums, int k, long long maxAllowedSum) {
+        int subarraysCnt = 1;
+        long long currSum = 0;
+        for(int x : nums) {
+            if(currSum + x <= maxAllowedSum) {
+                currSum += x;
+            } else {
+                subarraysCnt++;
+                currSum = x;
+                
+                if (subarraysCnt > k) return false;
+            }
+        }
+        return true;
     }
-
-    int best = INT_MAX;
-    int leftSum = 0;
-
-    for (int j = i; j <= n - c; j++) {
-        leftSum += nums[j];
-        int rightBest = solve(j + 1, c - 1, nums, dp);
-        int worstOfThisCut = max(leftSum, rightBest);
-        best = min(best, worstOfThisCut);
-    }
-
-    return dp[i][c] = best;
-}
-
-int splitArray(vector<int>& nums, int k) {
-    int n = nums.size();
-    vector<vector<int>> dp(n, vector<int>(k + 1, -1));
-    return solve(0, k, nums, dp);
-}
 };
