@@ -2,25 +2,32 @@ class Solution {
 public:
     int sumSubarrayMins(vector<int>& arr) {
         int n = arr.size();
-        long long ans = 0;
-        long long mod = 1e9 + 7;
+        long long MOD = 1e9 + 7;
+        vector<int>left(n);
+        vector<int>right(n);
         stack<int> st;
-        for(int i = 0 ; i <= n; i++){
-            int curr = (i == n ? 0 : arr[i]);
-            while(!st.empty() && arr[st.top()] > curr){
-                int mid = st.top();
+        for(int i = 0 ; i < n; i++){
+            while(!st.empty() && arr[st.top()] > arr[i]){
                 st.pop();
-                int left = st.empty() ? -1 : st.top();
-                int right = i;
-                long long l = mid - left;
-                long long r = right - mid;
-                long long prod = arr[mid] * l * r;
+            }
+            left[i] = st.empty() ? (i + 1) : (i - st.top());
+            st.push(i);
+        }
 
-                ans = (ans + prod) % mod;
+        while (!st.empty()) st.pop();
+
+        for(int i = n - 1; i >= 0; i--){
+            while(!st.empty() && arr[st.top()] >= arr[i]){
+                st.pop();
             }
-            if(i < n){
-                st.push(i);
-            }
+            right[i] = st.empty() ? (n - i) : (st.top() - i);
+            st.push(i);
+        }
+
+        long long ans = 0;
+        for (int i = 0; i < n; i++) {
+            long long prod = 1LL * left[i] * right[i];
+            ans = (ans + prod * arr[i]) % MOD;
         }
         return ans;
     }
