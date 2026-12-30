@@ -52,6 +52,7 @@
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/anujku-09/LeetCode/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1552-magnetic-force-between-two-balls](https://github.com/anujku-09/competitive_programming/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 | [1642-furthest-building-you-can-reach](https://github.com/anujku-09/competitive_programming/tree/main/1642-furthest-building-you-can-reach/) | Medium |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/anujku-09/competitive_programming/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anujku-09/LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/anujku-09/competitive_programming/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anujku-09/competitive_programming/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -191,6 +192,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/anujku-09/competitive_programming/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0386-lexicographical-numbers](https://github.com/anujku-09/LeetCode/tree/main/0386-lexicographical-numbers/) | Medium |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/anujku-09/competitive_programming/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/anujku-09/competitive_programming/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -362,6 +364,7 @@
 | [0191-number-of-1-bits](https://github.com/anujku-09/competitive_programming/tree/main/0191-number-of-1-bits/) | Easy |
 | [0260-single-number-iii](https://github.com/anujku-09/competitive_programming/tree/main/0260-single-number-iii/) | Medium |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/anujku-09/competitive_programming/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/anujku-09/competitive_programming/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
