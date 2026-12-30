@@ -38,6 +38,7 @@
 | [0260-single-number-iii](https://github.com/anujku-09/competitive_programming/tree/main/0260-single-number-iii/) | Medium |
 | [0321-create-maximum-number](https://github.com/anujku-09/LeetCode/tree/main/0321-create-maximum-number/) | Hard |
 | [0410-split-array-largest-sum](https://github.com/anujku-09/competitive_programming/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/anujku-09/competitive_programming/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/anujku-09/LeetCode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0496-next-greater-element-i](https://github.com/anujku-09/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/anujku-09/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -189,6 +190,7 @@
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/anujku-09/competitive_programming/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0386-lexicographical-numbers](https://github.com/anujku-09/LeetCode/tree/main/0386-lexicographical-numbers/) | Medium |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/anujku-09/competitive_programming/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -226,6 +228,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/anujku-09/LeetCode/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0146-lru-cache](https://github.com/anujku-09/LeetCode/tree/main/0146-lru-cache/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/anujku-09/competitive_programming/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/anujku-09/competitive_programming/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0496-next-greater-element-i](https://github.com/anujku-09/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anujku-09/competitive_programming/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Design
@@ -358,6 +361,7 @@
 | [0190-reverse-bits](https://github.com/anujku-09/competitive_programming/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/anujku-09/competitive_programming/tree/main/0191-number-of-1-bits/) | Easy |
 | [0260-single-number-iii](https://github.com/anujku-09/competitive_programming/tree/main/0260-single-number-iii/) | Medium |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/anujku-09/competitive_programming/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
