@@ -147,6 +147,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/anujku-09/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0386-lexicographical-numbers](https://github.com/anujku-09/LeetCode/tree/main/0386-lexicographical-numbers/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/anujku-09/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0547-number-of-provinces](https://github.com/anujku-09/competitive_programming/tree/main/0547-number-of-provinces/) | Medium |
 | [0834-sum-of-distances-in-tree](https://github.com/anujku-09/competitive_programming/tree/main/0834-sum-of-distances-in-tree/) | Hard |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -342,6 +343,7 @@
 | [0226-invert-binary-tree](https://github.com/anujku-09/competitive_programming/tree/main/0226-invert-binary-tree/) | Easy |
 | [0279-perfect-squares](https://github.com/anujku-09/competitive_programming/tree/main/0279-perfect-squares/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/anujku-09/competitive_programming/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0547-number-of-provinces](https://github.com/anujku-09/competitive_programming/tree/main/0547-number-of-provinces/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anujku-09/LeetCode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -418,6 +420,7 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0547-number-of-provinces](https://github.com/anujku-09/competitive_programming/tree/main/0547-number-of-provinces/) | Medium |
 | [0834-sum-of-distances-in-tree](https://github.com/anujku-09/competitive_programming/tree/main/0834-sum-of-distances-in-tree/) | Hard |
 | [1791-find-center-of-star-graph](https://github.com/anujku-09/competitive_programming/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Knapsack Problem
@@ -432,4 +435,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0410-split-array-largest-sum](https://github.com/anujku-09/competitive_programming/tree/main/0410-split-array-largest-sum/) | Hard |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0547-number-of-provinces](https://github.com/anujku-09/competitive_programming/tree/main/0547-number-of-provinces/) | Medium |
 <!---LeetCode Topics End-->
