@@ -36,6 +36,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/anujku-09/LeetCode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/anujku-09/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0260-single-number-iii](https://github.com/anujku-09/competitive_programming/tree/main/0260-single-number-iii/) | Medium |
+| [0307-range-sum-query-mutable](https://github.com/anujku-09/competitive_programming/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0321-create-maximum-number](https://github.com/anujku-09/LeetCode/tree/main/0321-create-maximum-number/) | Hard |
 | [0410-split-array-largest-sum](https://github.com/anujku-09/competitive_programming/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/anujku-09/competitive_programming/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
@@ -241,6 +242,7 @@
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/anujku-09/LeetCode/tree/main/0146-lru-cache/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/anujku-09/competitive_programming/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0307-range-sum-query-mutable](https://github.com/anujku-09/competitive_programming/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/anujku-09/LeetCode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0901-online-stock-span](https://github.com/anujku-09/LeetCode/tree/main/0901-online-stock-span/) | Medium |
 ## Data Stream
@@ -306,6 +308,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/anujku-09/competitive_programming/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0190-reverse-bits](https://github.com/anujku-09/competitive_programming/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/anujku-09/competitive_programming/tree/main/0191-number-of-1-bits/) | Easy |
+| [0307-range-sum-query-mutable](https://github.com/anujku-09/competitive_programming/tree/main/0307-range-sum-query-mutable/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -403,10 +406,12 @@
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/anujku-09/competitive_programming/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anujku-09/competitive_programming/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/anujku-09/competitive_programming/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anujku-09/competitive_programming/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -462,4 +467,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/anujku-09/competitive_programming/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Sqrt Decomposition
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/anujku-09/competitive_programming/tree/main/0307-range-sum-query-mutable/) | Medium |
 <!---LeetCode Topics End-->
