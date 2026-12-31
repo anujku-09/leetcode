@@ -51,6 +51,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/anujku-09/LeetCode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/anujku-09/LeetCode/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1552-magnetic-force-between-two-balls](https://github.com/anujku-09/competitive_programming/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/anujku-09/competitive_programming/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1642-furthest-building-you-can-reach](https://github.com/anujku-09/competitive_programming/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/anujku-09/competitive_programming/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anujku-09/LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
@@ -425,6 +426,7 @@
 | [0547-number-of-provinces](https://github.com/anujku-09/competitive_programming/tree/main/0547-number-of-provinces/) | Medium |
 | [0834-sum-of-distances-in-tree](https://github.com/anujku-09/competitive_programming/tree/main/0834-sum-of-distances-in-tree/) | Hard |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anujku-09/competitive_programming/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/anujku-09/competitive_programming/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/anujku-09/competitive_programming/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Knapsack Problem
 | Problem Name | Difficulty |
@@ -443,4 +445,21 @@
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/anujku-09/competitive_programming/tree/main/0547-number-of-provinces/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anujku-09/competitive_programming/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/anujku-09/competitive_programming/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Minimum Spanning Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/anujku-09/competitive_programming/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Prim's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/anujku-09/competitive_programming/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Kruskal's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/anujku-09/competitive_programming/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Borůvka's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/anujku-09/competitive_programming/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 <!---LeetCode Topics End-->
