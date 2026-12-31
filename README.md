@@ -419,6 +419,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0834-sum-of-distances-in-tree](https://github.com/anujku-09/competitive_programming/tree/main/0834-sum-of-distances-in-tree/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/anujku-09/competitive_programming/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
