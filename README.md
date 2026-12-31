@@ -149,6 +149,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/anujku-09/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/anujku-09/competitive_programming/tree/main/0547-number-of-provinces/) | Medium |
 | [0834-sum-of-distances-in-tree](https://github.com/anujku-09/competitive_programming/tree/main/0834-sum-of-distances-in-tree/) | Hard |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/anujku-09/competitive_programming/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -345,6 +346,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/anujku-09/competitive_programming/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0547-number-of-provinces](https://github.com/anujku-09/competitive_programming/tree/main/0547-number-of-provinces/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anujku-09/LeetCode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/anujku-09/competitive_programming/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -422,6 +424,7 @@
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/anujku-09/competitive_programming/tree/main/0547-number-of-provinces/) | Medium |
 | [0834-sum-of-distances-in-tree](https://github.com/anujku-09/competitive_programming/tree/main/0834-sum-of-distances-in-tree/) | Hard |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/anujku-09/competitive_programming/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/anujku-09/competitive_programming/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Knapsack Problem
 | Problem Name | Difficulty |
@@ -439,4 +442,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/anujku-09/competitive_programming/tree/main/0547-number-of-provinces/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/anujku-09/competitive_programming/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 <!---LeetCode Topics End-->
