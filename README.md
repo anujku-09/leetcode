@@ -12,6 +12,7 @@
 | [0278-first-bad-version](https://github.com/anujku-09/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/anujku-09/competitive_programming/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0410-split-array-largest-sum](https://github.com/anujku-09/competitive_programming/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0493-reverse-pairs](https://github.com/anujku-09/competitive_programming/tree/main/0493-reverse-pairs/) | Hard |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/anujku-09/LeetCode/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/anujku-09/LeetCode/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1552-magnetic-force-between-two-balls](https://github.com/anujku-09/competitive_programming/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
@@ -43,6 +44,7 @@
 | [0410-split-array-largest-sum](https://github.com/anujku-09/competitive_programming/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/anujku-09/competitive_programming/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/anujku-09/LeetCode/tree/main/0435-non-overlapping-intervals/) | Medium |
+| [0493-reverse-pairs](https://github.com/anujku-09/competitive_programming/tree/main/0493-reverse-pairs/) | Hard |
 | [0496-next-greater-element-i](https://github.com/anujku-09/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/anujku-09/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0630-course-schedule-iii](https://github.com/anujku-09/competitive_programming/tree/main/0630-course-schedule-iii/) | Hard |
@@ -312,6 +314,7 @@
 | [0191-number-of-1-bits](https://github.com/anujku-09/competitive_programming/tree/main/0191-number-of-1-bits/) | Easy |
 | [0307-range-sum-query-mutable](https://github.com/anujku-09/competitive_programming/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/anujku-09/competitive_programming/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0493-reverse-pairs](https://github.com/anujku-09/competitive_programming/tree/main/0493-reverse-pairs/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -327,6 +330,7 @@
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/anujku-09/LeetCode/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/anujku-09/competitive_programming/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0493-reverse-pairs](https://github.com/anujku-09/competitive_programming/tree/main/0493-reverse-pairs/) | Hard |
 ## Tournament Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -412,12 +416,14 @@
 | ------- | ------- |
 | [0307-range-sum-query-mutable](https://github.com/anujku-09/competitive_programming/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/anujku-09/competitive_programming/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0493-reverse-pairs](https://github.com/anujku-09/competitive_programming/tree/main/0493-reverse-pairs/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anujku-09/competitive_programming/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0307-range-sum-query-mutable](https://github.com/anujku-09/competitive_programming/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/anujku-09/competitive_programming/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0493-reverse-pairs](https://github.com/anujku-09/competitive_programming/tree/main/0493-reverse-pairs/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anujku-09/competitive_programming/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -481,8 +487,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/anujku-09/competitive_programming/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0493-reverse-pairs](https://github.com/anujku-09/competitive_programming/tree/main/0493-reverse-pairs/) | Hard |
 ## Treap
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/anujku-09/competitive_programming/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0493-reverse-pairs](https://github.com/anujku-09/competitive_programming/tree/main/0493-reverse-pairs/) | Hard |
 <!---LeetCode Topics End-->
