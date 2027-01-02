@@ -1,16 +1,22 @@
 class Solution {
 public:
     long long continuousSubarrays(vector<int>& nums) {
-        multiset<int> ms;
+        deque<int> mx, mn;
         long long ans = 0;
         int l = 0;
         for(int r = 0; r < nums.size(); r++) {
-            ms.insert(nums[r]);
-            while(*ms.rbegin() - *ms.begin() > 2){
-                ms.erase(ms.find(nums[l]));
+            while(!mx.empty() && nums[mx.back()] <= nums[r]) mx.pop_back();
+            mx.push_back(r);
+
+            while(!mn.empty() && nums[mn.back()] >= nums[r]) mn.pop_back();
+            mn.push_back(r);
+
+            while(nums[mx.front()] - nums[mn.front()] > 2) {
                 l++;
+                if (mx.front() < l) mx.pop_front();
+                if (mn.front() < l) mn.pop_front();
             }
-            ans += (r - l + 1);
+            ans += r - l + 1;
         }
         return ans;
     }
