@@ -60,6 +60,7 @@
 | [1642-furthest-building-you-can-reach](https://github.com/anujku-09/competitive_programming/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/anujku-09/competitive_programming/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anujku-09/LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2762-continuous-subarrays](https://github.com/anujku-09/competitive_programming/tree/main/2762-continuous-subarrays/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/anujku-09/competitive_programming/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anujku-09/competitive_programming/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/anujku-09/LeetCode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -325,6 +326,7 @@
 | [0871-minimum-number-of-refueling-stops](https://github.com/anujku-09/competitive_programming/tree/main/0871-minimum-number-of-refueling-stops/) | Hard |
 | [1046-last-stone-weight](https://github.com/anujku-09/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
 | [1642-furthest-building-you-can-reach](https://github.com/anujku-09/competitive_programming/tree/main/1642-furthest-building-you-can-reach/) | Medium |
+| [2762-continuous-subarrays](https://github.com/anujku-09/competitive_programming/tree/main/2762-continuous-subarrays/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -385,14 +387,17 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/anujku-09/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
+| [2762-continuous-subarrays](https://github.com/anujku-09/competitive_programming/tree/main/2762-continuous-subarrays/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/anujku-09/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
+| [2762-continuous-subarrays](https://github.com/anujku-09/competitive_programming/tree/main/2762-continuous-subarrays/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/anujku-09/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
+| [2762-continuous-subarrays](https://github.com/anujku-09/competitive_programming/tree/main/2762-continuous-subarrays/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -488,6 +493,7 @@
 | ------- | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/anujku-09/competitive_programming/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0493-reverse-pairs](https://github.com/anujku-09/competitive_programming/tree/main/0493-reverse-pairs/) | Hard |
+| [2762-continuous-subarrays](https://github.com/anujku-09/competitive_programming/tree/main/2762-continuous-subarrays/) | Medium |
 ## Treap
 | Problem Name | Difficulty |
 | ------- | ------- |
